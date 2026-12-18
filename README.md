@@ -97,7 +97,7 @@ Follow these steps to set up the **VIRTUAL-CARE-ASSISTANT**:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/abdulghaffaransari/Virtual-Care-Assistant.git
+git clone https://github.com/SumairSalam/Virtual-Care-Assistant-main.git
 cd Virtual-Care-Assistant
 ```
 
